@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>icon/folder-regular-full.svg</file>
+        <file>icon/pause-solid-full.svg</file>
+        <file>icon/play-solid-full.svg</file>
+        <file>icon/stop-solid-full.svg</file>
+        <file>icon/volume-high-solid-full.svg</file>
+    </qresource>
+</RCC>
